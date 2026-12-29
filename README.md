@@ -1,4 +1,4 @@
-# hakariza - Japan & US stock valuation
+# hakariza
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-hakariza - Japan & US stock valuation is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://hakariza.com/
+hakariza provides a platform for researching theoretical stock prices of Japanese and US equities. Users can compare calculated theoretical values with current market prices, view underlying assumptions and data sources, and explore investment insights. The service offers tools for stock screening, portfolio tracking, and market analysis without providing personalized investment advice.
+
+**Areas:** Finance · Stock · Valuation · Japan · US · Investment
+
+## hakariza on APIs.io
+
+Everything profiled for hakariza is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hakariza-com/](https://apis.io/providers/hakariza-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [hakariza Base Rates API](https://apis.io/apis/hakariza-com/hakariza-com-base-rates-api/) — The Base Rates API from hakariza, for base rates.
+- [hakariza Catalysts API](https://apis.io/apis/hakariza-com/hakariza-com-catalysts-api/) — The Catalysts API from hakariza, for catalysts.
+- [hakariza Companies API](https://apis.io/apis/hakariza-com/hakariza-com-companies-api/) — The Companies API from hakariza, for companies.
+- [hakariza Compare API](https://apis.io/apis/hakariza-com/hakariza-com-compare-api/) — The Compare API from hakariza, for compare.
+- [hakariza Content API](https://apis.io/apis/hakariza-com/hakariza-com-content-api/) — The Content API from hakariza, for content.
+- [hakariza Digest API](https://apis.io/apis/hakariza-com/hakariza-com-digest-api/) — The Digest API from hakariza, for digest.
+- [hakariza Entities API](https://apis.io/apis/hakariza-com/hakariza-com-entities-api/) — The Entities API from hakariza, for entities.
+- [hakariza Health API](https://apis.io/apis/hakariza-com/hakariza-com-health-api/) — The Health API from hakariza, for health.
+- [hakariza Home API](https://apis.io/apis/hakariza-com/hakariza-com-home-api/) — The Home API from hakariza, for home.
+- [hakariza Lists API](https://apis.io/apis/hakariza-com/hakariza-com-lists-api/) — The Lists API from hakariza, for lists.
+- [hakariza Macro API](https://apis.io/apis/hakariza-com/hakariza-com-macro-api/) — The Macro API from hakariza, for macro.
+- [hakariza News API](https://apis.io/apis/hakariza-com/hakariza-com-news-api/) — The News API from hakariza, for news.
+- [hakariza Ranking API](https://apis.io/apis/hakariza-com/hakariza-com-ranking-api/) — The Ranking API from hakariza, for ranking.
+- [hakariza Screener API](https://apis.io/apis/hakariza-com/hakariza-com-screener-api/) — The Screener API from hakariza, for screener.
+- [hakariza Search API](https://apis.io/apis/hakariza-com/hakariza-com-search-api/) — The Search API from hakariza, for search.
+- [hakariza Seo API](https://apis.io/apis/hakariza-com/hakariza-com-seo-api/) — The Seo API from hakariza, for seo.
+- [hakariza Snapshots API](https://apis.io/apis/hakariza-com/hakariza-com-snapshots-api/) — The Snapshots API from hakariza, for snapshots.
+- [hakariza Track Record API](https://apis.io/apis/hakariza-com/hakariza-com-track-record-api/) — The Track Record API from hakariza, for track record.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [hakariza Agentic Access](https://apis.io/agentic-access/hakariza-com/hakariza-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [hakariza API Rules](https://apis.io/rules/hakariza-com/hakariza-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [hakariza Authentication](https://apis.io/security/hakariza-com/hakariza-com-authentication/)
+- [hakariza Domain Security](https://apis.io/security/hakariza-com/hakariza-com-domain-security/)
+- [hakariza Vulnerability Disclosure](https://apis.io/security/hakariza-com/hakariza-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://hakariza.com/)
+- [Documentation](https://hakariza.com/learn)
+- [Getting started](https://hakariza.com/screener)
+- [API reference](https://hakariza.com/developers)
+- [Terms of service](https://hakariza.com/learn/terms)
+- [Privacy policy](https://hakariza.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 38.9** — thin · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 35.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 39.5 |
+| Access clarity | 17.0 |
+
+**Agent readiness 41.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 30.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hakariza-com/](https://apis.io/providers/hakariza-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for hakariza: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/hakariza-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
